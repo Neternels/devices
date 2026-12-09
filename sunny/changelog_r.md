@@ -5,9 +5,15 @@ Type: Bleeding Edge
 Device: Redmi Note 10
 Compiler: Eva GCC 14.0.0
 Branch: staging
-Build Number: r18a2
+Build Number: r18a3
 ```
 ## Changelog
+**-r18a3**
+* Implement QCACLD-3.0 packet injection support.
+* Backport BPF from android13-5.15 to support Android 17 QPR2.
+* Backport build fixes for OpenSSL 4.x.
+* Backport memory_recursiveprot cgroup to avoid cgroup mount failure.
+
 **-r18a2**
 * Enable relevant configurations for netd_integration_test.
 * Enable CONFIG_XFRM_MIGRATE to pass NetdBinderTest#XfrmMigrate.
