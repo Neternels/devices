@@ -5,9 +5,15 @@ Type: Bleeding Edge
 Device: Redmi Note 10
 Compiler: Eva GCC 14.0.0
 Branch: staging
-Build Number: r18a3
+Build Number: r18a4
 ```
 ## Changelog
+**-r18a4**
+* Backport uvc driver from android16-6.12.
+* Implement HBM switching from the backlight level.
+* Allow setting brightness upto 4095.
+* Apply DC dimming on top of the userspace PCC to fix DC dimming with other panel modes.
+
 **-r18a3**
 * Implement QCACLD-3.0 packet injection support.
 * Backport BPF from android13-5.15 to support Android 17 QPR2.

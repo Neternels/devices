@@ -2,11 +2,11 @@
 {
   "kernel": {
   "name": "NetErnels",
-  "version": "r18a3",
-  "link": "https://github.com/NetErnels/devices/releases/download/r18a3/NetErnels-sunny-r18a3.zip",
+  "version": "r18a4",
+  "link": "https://github.com/NetErnels/devices/releases/download/r18a4/NetErnels-sunny-r18a4.zip",
   "changelog_url": "https://raw.githubusercontent.com/NetErnels/devices/master/sunny/changelog_r.md",
-  "date": "2026-12-10",
-  "sha1": "3c0139c0da11609d672acd1090cf0f43ba7d2f7d"
+  "date": "2026-12-29",
+  "sha1": "f6fb7c20b2fb18a22937ca7716380486030731a6"
   },
   "support": {
     "link": "https://t.me/neternels_chat"
