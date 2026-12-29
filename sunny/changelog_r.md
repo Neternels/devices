@@ -5,9 +5,14 @@ Type: Bleeding Edge
 Device: Redmi Note 10
 Compiler: Eva GCC 14.0.0
 Branch: staging
-Build Number: r18a4
+Build Number: r18a5
 ```
 ## Changelog
+**-r18a5**
+* Backport vb2 epoll fix for DeviceAsWebcam to work fine with guvcview.
+* Implement variable vibration intensity.
+* Make variable vibration intensity level based (1 to 10).
+
 **-r18a4**
 * Backport uvc driver from android16-6.12.
 * Implement HBM switching from the backlight level.
